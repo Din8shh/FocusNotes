@@ -1,0 +1,395 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* FocusNotesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000101 /* FocusNotesApp.swift */; };
+		A10000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000102 /* ContentView.swift */; };
+		A10000000000000000000003 /* TaskStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000103 /* TaskStatus.swift */; };
+		A10000000000000000000004 /* TimerMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000104 /* TimerMode.swift */; };
+		A10000000000000000000005 /* TaskItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000105 /* TaskItem.swift */; };
+		A10000000000000000000006 /* TimerSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000106 /* TimerSession.swift */; };
+		A10000000000000000000007 /* DateFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000107 /* DateFormatting.swift */; };
+		A10000000000000000000008 /* PreviewSampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000108 /* PreviewSampleData.swift */; };
+		A10000000000000000000009 /* PomodoroSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000109 /* PomodoroSettings.swift */; };
+		A10000000000000000000010 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000110 /* NotificationService.swift */; };
+		A10000000000000000000011 /* TimerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000111 /* TimerEngine.swift */; };
+		A10000000000000000000012 /* QuickAddBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000112 /* QuickAddBar.swift */; };
+		A10000000000000000000013 /* TaskRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000113 /* TaskRowView.swift */; };
+		A10000000000000000000014 /* TaskListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000114 /* TaskListView.swift */; };
+		A10000000000000000000015 /* TaskDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000115 /* TaskDetailView.swift */; };
+		A10000000000000000000016 /* FocusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000116 /* FocusView.swift */; };
+		A10000000000000000000017 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000117 /* TodayView.swift */; };
+		A10000000000000000000018 /* TimerCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000118 /* TimerCardView.swift */; };
+		A10000000000000000000019 /* PomodoroRingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000119 /* PomodoroRingView.swift */; };
+		A10000000000000000000020 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000120 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000101 /* FocusNotesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusNotesApp.swift; sourceTree = "<group>"; };
+		A10000000000000000000102 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A10000000000000000000103 /* TaskStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskStatus.swift; sourceTree = "<group>"; };
+		A10000000000000000000104 /* TimerMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerMode.swift; sourceTree = "<group>"; };
+		A10000000000000000000105 /* TaskItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskItem.swift; sourceTree = "<group>"; };
+		A10000000000000000000106 /* TimerSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerSession.swift; sourceTree = "<group>"; };
+		A10000000000000000000107 /* DateFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateFormatting.swift; sourceTree = "<group>"; };
+		A10000000000000000000108 /* PreviewSampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewSampleData.swift; sourceTree = "<group>"; };
+		A10000000000000000000109 /* PomodoroSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroSettings.swift; sourceTree = "<group>"; };
+		A10000000000000000000110 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		A10000000000000000000111 /* TimerEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerEngine.swift; sourceTree = "<group>"; };
+		A10000000000000000000112 /* QuickAddBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickAddBar.swift; sourceTree = "<group>"; };
+		A10000000000000000000113 /* TaskRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskRowView.swift; sourceTree = "<group>"; };
+		A10000000000000000000114 /* TaskListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskListView.swift; sourceTree = "<group>"; };
+		A10000000000000000000115 /* TaskDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskDetailView.swift; sourceTree = "<group>"; };
+		A10000000000000000000116 /* FocusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusView.swift; sourceTree = "<group>"; };
+		A10000000000000000000117 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		A10000000000000000000118 /* TimerCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerCardView.swift; sourceTree = "<group>"; };
+		A10000000000000000000119 /* PomodoroRingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroRingView.swift; sourceTree = "<group>"; };
+		A10000000000000000000120 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000000000000000000199 /* FocusNotes.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FocusNotes.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000000000000000000201 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000000000000000000301 = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000302 /* FocusNotes */,
+				A10000000000000000000303 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000302 /* FocusNotes */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000101 /* FocusNotesApp.swift */,
+				A10000000000000000000304 /* Models */,
+				A10000000000000000000305 /* Services */,
+				A10000000000000000000306 /* Views */,
+				A10000000000000000000307 /* Utilities */,
+				A10000000000000000000120 /* Assets.xcassets */,
+			);
+			path = FocusNotes;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000303 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000199 /* FocusNotes.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000304 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000103 /* TaskStatus.swift */,
+				A10000000000000000000104 /* TimerMode.swift */,
+				A10000000000000000000105 /* TaskItem.swift */,
+				A10000000000000000000106 /* TimerSession.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000305 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000109 /* PomodoroSettings.swift */,
+				A10000000000000000000110 /* NotificationService.swift */,
+				A10000000000000000000111 /* TimerEngine.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000306 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000102 /* ContentView.swift */,
+				A10000000000000000000308 /* Tasks */,
+				A10000000000000000000309 /* Focus */,
+				A10000000000000000000310 /* Today */,
+				A10000000000000000000311 /* Timer */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000307 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000107 /* DateFormatting.swift */,
+				A10000000000000000000108 /* PreviewSampleData.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000308 /* Tasks */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000112 /* QuickAddBar.swift */,
+				A10000000000000000000113 /* TaskRowView.swift */,
+				A10000000000000000000114 /* TaskListView.swift */,
+				A10000000000000000000115 /* TaskDetailView.swift */,
+			);
+			path = Tasks;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000309 /* Focus */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000116 /* FocusView.swift */,
+			);
+			path = Focus;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000310 /* Today */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000117 /* TodayView.swift */,
+			);
+			path = Today;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000311 /* Timer */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000118 /* TimerCardView.swift */,
+				A10000000000000000000119 /* PomodoroRingView.swift */,
+			);
+			path = Timer;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000401 /* FocusNotes */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000602 /* Build configuration list for PBXNativeTarget "FocusNotes" */;
+			buildPhases = (
+				A10000000000000000000402 /* Sources */,
+				A10000000000000000000201 /* Frameworks */,
+				A10000000000000000000403 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FocusNotes;
+			productName = FocusNotes;
+			productReference = A10000000000000000000199 /* FocusNotes.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000000000000000000501 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A10000000000000000000401 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A10000000000000000000601 /* Build configuration list for PBXProject "FocusNotes" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A10000000000000000000301;
+			productRefGroup = A10000000000000000000303 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000000000000000000401 /* FocusNotes */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000000000000000000403 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000020 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000000000000000000402 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* FocusNotesApp.swift in Sources */,
+				A10000000000000000000002 /* ContentView.swift in Sources */,
+				A10000000000000000000003 /* TaskStatus.swift in Sources */,
+				A10000000000000000000004 /* TimerMode.swift in Sources */,
+				A10000000000000000000005 /* TaskItem.swift in Sources */,
+				A10000000000000000000006 /* TimerSession.swift in Sources */,
+				A10000000000000000000007 /* DateFormatting.swift in Sources */,
+				A10000000000000000000008 /* PreviewSampleData.swift in Sources */,
+				A10000000000000000000009 /* PomodoroSettings.swift in Sources */,
+				A10000000000000000000010 /* NotificationService.swift in Sources */,
+				A10000000000000000000011 /* TimerEngine.swift in Sources */,
+				A10000000000000000000012 /* QuickAddBar.swift in Sources */,
+				A10000000000000000000013 /* TaskRowView.swift in Sources */,
+				A10000000000000000000014 /* TaskListView.swift in Sources */,
+				A10000000000000000000015 /* TaskDetailView.swift in Sources */,
+				A10000000000000000000016 /* FocusView.swift in Sources */,
+				A10000000000000000000017 /* TodayView.swift in Sources */,
+				A10000000000000000000018 /* TimerCardView.swift in Sources */,
+				A10000000000000000000019 /* PomodoroRingView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A10000000000000000000701 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A10000000000000000000702 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A10000000000000000000703 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = FocusNotes;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.focusnotes.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A10000000000000000000704 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = FocusNotes;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.focusnotes.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000000000000000000601 /* Build configuration list for PBXProject "FocusNotes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000701 /* Debug */,
+				A10000000000000000000702 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000000000000000000602 /* Build configuration list for PBXNativeTarget "FocusNotes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000703 /* Debug */,
+				A10000000000000000000704 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A10000000000000000000501 /* Project object */;
+}
