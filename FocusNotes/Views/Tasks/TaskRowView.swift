@@ -34,7 +34,7 @@ struct TaskRowView: View {
     let task: TaskItem
     var showsFocusIndicator: Bool = true
 
-    private var engine = TimerEngine.shared
+    let engine = TimerEngine.shared
 
     var body: some View {
         HStack(alignment: .center, spacing: 12) {
