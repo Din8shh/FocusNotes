@@ -7,7 +7,7 @@ struct TimerCardView: View {
     var allTasks: [TaskItem]
 
     @State private var selectedMode: TimerMode = .elapsed
-    private var engine = TimerEngine.shared
+    let engine = TimerEngine.shared
 
     var body: some View {
         TimelineView(.periodic(from: .now, by: 1)) { timeline in
